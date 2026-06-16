@@ -33591,5 +33591,12 @@
     "author": "Aziz Zahran",
     "description": "Automatically removes the background color from pasted images. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aziz-zahran/obsidian-chroma-key"
+  },
+  {
+    "id": "image-md-description",
+    "name": "Image Markdown Description",
+    "author": "satojin219",
+    "description": "Edit image (PNG/JPEG) descriptions as Markdown and persist them as image metadata.",
+    "repo": "satojin219/obsidian-image-md-description-plugin"
   }
 ]
